@@ -1,0 +1,13 @@
+[
+  {
+    "id": "lab-01",
+    "name": "1 号 · 示例节点",
+    "environment": "实验柜01",
+    "address": "192.0.2.11",
+    "port": 22,
+    "user": "monitor",
+    "auth": "key",
+    "skip_cmdline": true,
+    "enabled": false
+  }
+]
